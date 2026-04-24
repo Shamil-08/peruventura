@@ -1,0 +1,74 @@
+.footer {
+  background: var(--black);
+  color: rgba(255,255,255,.75);
+  margin-top: 80px;
+}
+
+.footer__top {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 48px;
+  padding: 64px 24px 48px;
+}
+
+.footer__brand { display: flex; flex-direction: column; gap: 16px; }
+.footer__logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  color: var(--white);
+}
+.footer__logo strong { color: var(--red-light); }
+.footer__brand p { font-size: 0.875rem; line-height: 1.6; max-width: 240px; }
+
+.footer__socials { display: flex; gap: 12px; margin-top: 4px; }
+.footer__social {
+  width: 40px; height: 40px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  transition: var(--transition);
+  background: rgba(255,255,255,.08);
+  color: rgba(255,255,255,.8);
+}
+.footer__social:hover { transform: translateY(-3px); }
+.footer__social--ig:hover { background: linear-gradient(135deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888); color: #fff; }
+.footer__social--tt:hover { background: #010101; color: #fff; }
+.footer__social--fb:hover { background: #1877f2; color: #fff; }
+
+.footer__col h4 {
+  font-family: var(--font-display);
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--white);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+.footer__col ul { display: flex; flex-direction: column; gap: 10px; }
+.footer__col a {
+  font-size: 0.875rem;
+  color: rgba(255,255,255,.6);
+  transition: var(--transition);
+}
+.footer__col a:hover { color: var(--red-light); padding-left: 4px; }
+
+.footer__bottom {
+  border-top: 1px solid rgba(255,255,255,.08);
+  padding: 20px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.8rem;
+  color: rgba(255,255,255,.4);
+}
+
+@media (max-width: 860px) {
+  .footer__top { grid-template-columns: 1fr 1fr; gap: 32px; }
+  .footer__brand { grid-column: 1/-1; }
+  .footer__bottom { flex-direction: column; gap: 8px; text-align: center; }
+}
+@media (max-width: 480px) {
+  .footer__top { grid-template-columns: 1fr; }
+}
